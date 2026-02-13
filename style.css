@@ -174,7 +174,7 @@ nav ul li a {
   border-radius: 10px;
 }
 @media (max-width: 1050px) {
-  .air{
+  .air {
     flex-direction: column;
   }
 }
